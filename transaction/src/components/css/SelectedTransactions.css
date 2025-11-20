@@ -1,0 +1,57 @@
+.container {
+  border: 2px solid black;
+  width: 200px;
+  min-height: 200px;
+  padding: 10px;
+  width: 400px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: center;
+}
+.transaction{
+    background-color: #90b8a8;
+    padding: 5%;
+    margin-right: 5px;
+    text-align: center;
+    border-radius: 10px;
+    border: solid 1px black;
+    margin-bottom: 10px;
+}
+.tran{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.total{
+    margin-top: 10px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px; 
+}
+.subtotal{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px; 
+}
+
+.title{
+    width: 100%;
+    background-color: #80b9ba;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.bt{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bt button{
+    width: 120px;
+}
+
+

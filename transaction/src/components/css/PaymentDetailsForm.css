@@ -1,0 +1,21 @@
+.ct{
+    position: absolute;
+    top: 360px;
+    right: 720px;
+
+     opacity: 0;
+    transform: translateX(20px);
+    animation: fadeIn 0.8s ease forwards;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
